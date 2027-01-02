@@ -49,9 +49,9 @@ Small, copy-paste-friendly fixes for things SwiftUI makes harder than they shoul
 <summary><b>Recent public activity</b> <sub>(refreshes daily; most of my work is in private repos)</sub></summary>
 
 <!-- RECENT:start -->
-- 🔨 Pushed to [akashkottil/zelexto-landing](https://github.com/akashkottil/zelexto-landing) · <sub>4 days ago</sub>
-- 🔨 Pushed to [zelexto/zelexto-creatives](https://github.com/zelexto/zelexto-creatives) · <sub>4 days ago</sub>
-- 🔨 Pushed to [zelcodes-io/zelcodes-io.github.io](https://github.com/zelcodes-io/zelcodes-io.github.io) · <sub>27 days ago</sub>
+- 🔨 Pushed to [akashkottil/zelexto-landing](https://github.com/akashkottil/zelexto-landing) · <sub>5 days ago</sub>
+- 🔨 Pushed to [zelexto/zelexto-creatives](https://github.com/zelexto/zelexto-creatives) · <sub>5 days ago</sub>
+- 🔨 Pushed to [zelcodes-io/zelcodes-io.github.io](https://github.com/zelcodes-io/zelcodes-io.github.io) · <sub>28 days ago</sub>
 <!-- RECENT:end -->
 
 </details>
